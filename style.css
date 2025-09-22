@@ -1,0 +1,125 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap');
+
+:root {
+    --clr-blue: hsl(215, 51%, 70%);
+    --clr-cyan: hsl(178, 100%, 50%);
+    --bg-blue: hsl(217, 54%, 11%);
+    --card-blue: hsl(216, 50%, 16%);
+    --line-blue: hsl(215, 32%, 27%);
+    --clr-text: hsl(0, 0%, 100%);
+}
+
+/* 
+    - Mobile: 375px 
+    - Desktop: 1440px 
+*/
+
+/* reset CSS */
+*,*::before,*::after {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+html {
+    font-size: 62.5%;
+}
+
+body {
+    font-size: 1.8rem;
+    font-family: "Outfit", sans-serif;
+    background: var(--bg-blue);
+}
+
+a {
+    text-decoration: none;
+}
+
+ul {
+    list-style-type: none;
+}
+
+.wrapper {
+    width: 90%;
+    margin: 0 auto;
+    height: 100dvh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* card component */
+.card {
+    width: 100%;
+    max-width: 400px; /* ✅ meglio usare max-width */
+    border-radius: 1rem;
+    background: var(--card-blue);
+    overflow: hidden;
+}
+
+.card .card__head {
+    padding: 2rem;
+    flex: 1;
+}
+
+.card .card__body {
+    padding: 2rem;
+    flex: 1;
+}
+
+.card .card__head img {
+    width: 100%;
+    height: auto;
+    border-radius: 1rem;
+}
+
+.card .card__body h3 {
+    color: var(--clr-text);
+    padding-bottom: 2rem;
+}
+
+.card .card__body p {
+    font-weight: 100;
+    padding-bottom: 4rem;
+    color: var(--clr-text);
+}
+
+/* ✅ allineamento verticale */
+.card .card__body .card__body--info {
+    display: flex;
+    justify-content: space-between;
+}
+
+.card .card__body .card__body--info > * {
+    display: flex;
+    gap: 1rem;
+    align-items: center; /* fix: verticale */
+}
+
+.card .card__body .card__body--info .card__body--info-price img {
+    width: 15px;
+    height: 15px;
+}
+
+.card .card__body .card__body--info .card__body--info-time img {
+    width: 15px;
+    height: 15px;
+}
+
+.card .card__body .line {
+    width: 100%;
+    height: .1rem;
+    margin-bottom: 2rem;
+    background: #ffffff35;
+}
+
+.card .card__body .card__body-pfp {
+    display: flex;
+    justify-content: space-between;
+}
+
+.card .card__body .card__body-pfp img {
+    width: 50px;
+    height: 50px;
+}
+
